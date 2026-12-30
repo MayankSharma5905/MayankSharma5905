@@ -83,7 +83,7 @@ A full-stack Human Resource Management System focused on managing employees, att
 </p>
 
 ---
-
+https://hilabel.vercel.app/
 ## ⭐ Featured Projects
 
 ### 🏢 HRMS System
@@ -94,6 +94,18 @@ A full-stack HR management platform designed for employee management, attendance
 **Tech:** React · Node.js · Express · Firebase · REST API
 
 🔗 [View Project](https://github.com/ketanjangir129-stack/HRMS-System)
+
+---
+
+### Hi_Label
+
+A label scanner app which help user to know whats inside the packet.
+live link: https://hilabel.vercel.app/
+
+**Tech:** javascript · typescript · sarvam-105b-conversation ·sarvam bulbul ·sarvam saras
+
+🔗 [View Repository](https://github.com/MayankSharma5905/Hi_Label)
+
 
 ---
 
